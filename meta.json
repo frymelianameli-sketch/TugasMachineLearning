@@ -1,0 +1,71 @@
+{
+  "model_terbaik": "Logistic Regression",
+  "parameter": {
+    "C": 100,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": null,
+    "max_iter": 5000,
+    "multi_class": "deprecated",
+    "n_jobs": null,
+    "penalty": "l2",
+    "random_state": null,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "label": {
+    "0": "Bisa dimakan",
+    "1": "Beracun"
+  },
+  "fitur": [
+    "cap-shape",
+    "cap-surface",
+    "cap-color",
+    "bruises",
+    "odor",
+    "gill-attachment",
+    "gill-spacing",
+    "gill-size",
+    "gill-color",
+    "stalk-shape",
+    "stalk-root",
+    "stalk-surface-above-ring",
+    "stalk-surface-below-ring",
+    "stalk-color-above-ring",
+    "stalk-color-below-ring",
+    "veil-type",
+    "veil-color",
+    "ring-number",
+    "ring-type",
+    "spore-print-color",
+    "population",
+    "habitat"
+  ],
+  "hasil": {
+    "Logistic Regression": {
+      "F1 CV": 1.0,
+      "Akurasi Uji": 1.0,
+      "Presisi": 1.0,
+      "Recall": 1.0,
+      "F1 Uji": 1.0
+    },
+    "SVM": {
+      "F1 CV": 1.0,
+      "Akurasi Uji": 1.0,
+      "Presisi": 1.0,
+      "Recall": 1.0,
+      "F1 Uji": 1.0
+    },
+    "Random Forest": {
+      "F1 CV": 1.0,
+      "Akurasi Uji": 1.0,
+      "Presisi": 1.0,
+      "Recall": 1.0,
+      "F1 Uji": 1.0
+    }
+  }
+}
